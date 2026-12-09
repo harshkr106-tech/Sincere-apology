@@ -1,0 +1,519 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry, Arina ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff7f8;
+    color: #59404a;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #fff0f3, #ffe0e8, #fff8fa);
+    position: relative;
+}
+
+.hero-content {
+    max-width: 650px;
+    animation: appear 1.5s ease;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 9vw, 5rem);
+    color: #c45e7d;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #876b76;
+}
+
+.eyebrow {
+    letter-spacing: 4px;
+    font-size: 11px;
+    color: #a75b73;
+    text-transform: uppercase;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: .3s;
+}
+
+.main-btn {
+    margin-top: 30px;
+    background: #c96f89;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 40px;
+    font-size: 14px;
+    box-shadow: 0 8px 25px #d98ca455;
+}
+
+.main-btn:hover {
+    transform: translateY(-4px);
+    background: #ad536e;
+}
+
+.heart {
+    position: absolute;
+    color: #e7a1b5;
+    opacity: .6;
+    animation: float 7s infinite ease-in-out;
+    pointer-events: none;
+}
+
+.heart:nth-child(1) {
+    top: 15%;
+    left: 10%;
+    font-size: 30px;
+}
+
+.heart:nth-child(2) {
+    top: 25%;
+    right: 12%;
+    font-size: 24px;
+    animation-delay: 2s;
+}
+
+.heart:nth-child(3) {
+    bottom: 15%;
+    left: 18%;
+    font-size: 22px;
+    animation-delay: 3s;
+}
+
+.heart:nth-child(4) {
+    bottom: 20%;
+    right: 15%;
+    font-size: 35px;
+    animation-delay: 1s;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-25px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.card {
+    background: white;
+    padding: 40px 30px;
+    margin: 30px 0;
+    border-radius: 22px;
+    box-shadow: 0 10px 40px #c17b8c18;
+    border: 1px solid #f7e1e7;
+    opacity: 0;
+    transform: translateY(35px);
+    transition: .8s ease;
+}
+
+.card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.number {
+    color: #c96f89;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #b85e79;
+    margin: 15px 0 22px;
+}
+
+.card p {
+    color: #806b73;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+.signature {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 19px !important;
+    color: #b85e79 !important;
+    margin-top: 25px;
+}
+
+.promises {
+    list-style: none;
+}
+
+.promises li {
+    padding: 15px 0;
+    border-bottom: 1px solid #f7e5e9;
+    color: #806b73;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.promises li:last-child {
+    border: none;
+}
+
+.promises span {
+    color: #d47e98;
+    margin-right: 10px;
+}
+
+.final {
+    text-align: center;
+    background: linear-gradient(135deg, #fff0f4, #fff);
+}
+
+.final h2 {
+    font-size: 34px;
+}
+
+.final .main-btn {
+    margin-top: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    color: #b28d99;
+    font-size: 12px;
+}
+
+@media(max-width: 600px) {
+    .card {
+        padding: 30px 23px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero" id="home">
+
+    <div class="heart">♡</div>
+    <div class="heart">♥</div>
+    <div class="heart">✿</div>
+    <div class="heart">♡</div>
+
+    <div class="hero-content">
+        <div class="eyebrow">A little letter from Harsh</div>
+
+        <h1>I'm Sorry,<br>Arina ❤️</h1>
+
+        <p>
+            There are things I wish I could explain
+            better, feelings I wish I could express,
+            and an apology I genuinely want you to hear.
+        </p>
+
+        <button class="main-btn" onclick="openLetter()">
+            Open My Heart ♡
+        </button>
+    </div>
+</section>
+
+<main class="container">
+
+    <section class="card" id="apology">
+        <div class="number">01 — MY APOLOGY</div>
+
+        <h2>You deserved better, Arina.</h2>
+
+        <p>My dear Arina,</p>
+
+        <p>
+            I'm genuinely sorry for talking to other girls
+            in a way that hurt you and made you question
+            my loyalty.
+        </p>
+
+        <p>
+            I understand why you're hurt, why you have
+            doubts about me, and why trusting my words
+            might be difficult right now.
+        </p>
+
+        <p>
+            I don't want to make excuses or blame anyone
+            else. I take responsibility for my actions
+            and for making you feel this way.
+        </p>
+
+        <p>
+            You deserve honesty, respect, loyalty and
+            emotional security. I should have been more
+            thoughtful about how my actions could affect you.
+        </p>
+
+        <p>
+            I know saying sorry cannot magically fix
+            everything. I know trust takes time, patience
+            and consistent effort.
+        </p>
+
+        <p class="signature">
+            I'm truly sorry, Arina. ❤️<br>
+            — Harsh
+        </p>
+    </section>
+
+
+    <section class="card">
+        <div class="number">02 — WHAT I UNDERSTAND</div>
+
+        <h2>Your feelings matter to me.</h2>
+
+        <p>
+            I understand that my actions may have made
+            you feel insecure, disappointed and unsure
+            about our relationship.
+        </p>
+
+        <p>
+            You might wonder whether you can believe me
+            again, and I understand that.
+        </p>
+
+        <p>
+            I don't expect you to forget what happened
+            or pretend that everything is okay.
+        </p>
+
+        <p>
+            I want to listen to you, understand your
+            feelings and have honest conversations
+            without getting defensive.
+        </p>
+
+        <p>
+            You deserve to feel heard, respected and
+            valued. Your feelings are important.
+        </p>
+    </section>
+
+
+    <section class="card">
+        <div class="number">03 — MY PROMISES</div>
+
+        <h2>Things I want to do better.</h2>
+
+        <ul class="promises">
+
+            <li>
+                <span>♡</span>
+                <strong>Honesty:</strong>
+                I'll be truthful with you, even when
+                conversations are difficult.
+            </li>
+
+            <li>
+                <span>♡</span>
+                <strong>Loyalty:</strong>
+                I'll respect our relationship and
+                maintain appropriate boundaries.
+            </li>
+
+            <li>
+                <span>♡</span>
+                <strong>Communication:</strong>
+                I'll talk openly instead of hiding
+                things or avoiding difficult discussions.
+            </li>
+
+            <li>
+                <span>♡</span>
+                <strong>Consistency:</strong>
+                I'll make an effort to ensure my actions
+                match the promises I make.
+            </li>
+
+            <li>
+                <span>♡</span>
+                <strong>Respect:</strong>
+                I'll respect your feelings, your boundaries
+                and the time you need.
+            </li>
+
+            <li>
+                <span>♡</span>
+                <strong>Understanding:</strong>
+                I'll listen instead of immediately
+                defending myself.
+            </li>
+
+        </ul>
+    </section>
+
+
+    <section class="card final">
+        <div class="number">04 — ONE LAST THING</div>
+
+        <h2>You're important to me, Arina. ❤️</h2>
+
+        <p>
+            I don't expect this little website to solve
+            everything between us.
+        </p>
+
+        <p>
+            I just wanted to make something that reminds
+            you that I recognise where I went wrong
+            and that I'm willing to work on myself.
+        </p>
+
+        <p>
+            You don't have to forgive me immediately.
+            You don't have to trust me just because
+            I wrote these words.
+        </p>
+
+        <p>
+            I hope that with time, patience and genuine
+            effort, my actions can speak louder than
+            this apology.
+        </p>
+
+        <p class="signature">
+            With love and sincerity,<br>
+            Yours, Harsh ❤️
+        </p>
+
+        <button class="main-btn" onclick="goHome()">
+            Read It Again ♡
+        </button>
+    </section>
+
+</main>
+
+<footer>
+    Made with sincerity, for Arina ♡<br><br>
+    — Harsh
+</footer>
+
+<script>
+
+function openLetter() {
+    document.getElementById("apology").scrollIntoView({
+        behavior: "smooth"
+    });
+
+    createHearts();
+}
+
+function goHome() {
+    document.getElementById("home").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function createHearts() {
+    for (let i = 0; i < 12; i++) {
+        let heart = document.createElement("div");
+
+        heart.innerHTML = Math.random() > 0.5 ? "♡" : "♥";
+
+        heart.style.position = "fixed";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.bottom = "-20px";
+        heart.style.color = "#d47e98";
+        heart.style.fontSize = "22px";
+        heart.style.pointerEvents = "none";
+        heart.style.zIndex = "9999";
+
+        document.body.appendChild(heart);
+
+        heart.animate([
+            {
+                transform: "translateY(0) rotate(0deg)",
+                opacity: 1
+            },
+            {
+                transform: "translateY(-100vh) rotate(40deg)",
+                opacity: 0
+            }
+        ], {
+            duration: 2500 + Math.random() * 1500,
+            easing: "ease-out"
+        });
+
+        setTimeout(() => heart.remove(), 4000);
+    }
+}
+
+// Reveal sections while scrolling
+
+const observer = new IntersectionObserver(
+    entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+                observer.unobserve(entry.target);
+            }
+        });
+    },
+    { threshold: 0.12 }
+);
+
+document.querySelectorAll(".card").forEach(card => {
+    observer.observe(card);
+});
+
+</script>
+
+</body>
+</html>
